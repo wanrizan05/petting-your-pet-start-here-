@@ -1,0 +1,97 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="%ZcNT;m`pUdq#/s^iaMm" x="-132" y="-10"><statement name="HANDLER"><block type="device_show_leds" id="vQJSGi8K;rC8.cqsk4F0"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        # # # # # 
+        . . . . .
+        `</field></block></statement></block><block type="device_button_event" id="V~A7Nd+oyLT0AH_p5a|#" x="82" y="-1"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="#h8VJZ{BtrdaWH!0%AtO"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        # . . . # 
+        . # # # .
+        `</field></block></statement></block><block type="device_button_event" id=")A7_r8gZ3rm{-U2#uw)p" x="299" y="1"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="device_show_leds" id="WKNI^6{emg}d8T[Y:Ke/"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # # # . 
+        # . . . #
+        `</field></block></statement></block><block type="device_button_event" id="c4]IVJ=gjZ%)v3I(*ZRG" x="521" y="-9"><field name="NAME">Button.AB</field><statement name="HANDLER"><block type="device_show_leds" id=")HRjr.6i}5J)NY2]B4#4"><field name="LEDS">`
+        . . . . . 
+        . . # . # 
+        . . . . . 
+        # . . . # 
+        . # # # .
+        `</field><next><block type="device_show_leds" id="jyl$!oS^,;?xr~]{vAaY"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        # # # # # 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="iM{%HD^-e.*;41ijMbA`"><field name="LEDS">`
+        . . . . . 
+        # . # . . 
+        . . . . . 
+        # . . . # 
+        . # # # .
+        `</field></block></next></block></next></block></statement></block><block type="device_gesture_event" id="-|qn63TC~;Z_C3u,Eqs7" x="80" y="327"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="device_show_leds" id="t,iOCTKROF^@Nehfqz#p"><field name="LEDS">`
+        . # . # . 
+        . . . . . 
+        . . . . . 
+        # . . . # 
+        . # # # .
+        `</field><next><block type="device_show_leds" id="F)ft/03O[cOZ8!y29zjj"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        # # # # # 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="84aO+6OB784$4B[#KRkv"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . # . # . 
+        # . . . # 
+        . # # # .
+        `</field></block></next></block></next></block></statement></block><block type="input_logo_event" id="zvV~?nKtX,y3LI17El^0" x="303" y="337"><field name="action">TouchButtonEvent.Pressed</field><statement name="HANDLER"><block type="device_show_leds" id="H`Ba/W3zEj5n(PPglXp["><field name="LEDS">`
+        . . . . . 
+        . . # . # 
+        . . . . . 
+        # . . . # 
+        . # # # .
+        `</field><next><block type="device_show_leds" id="y`UL+dN;j*-2:_;74}7?"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        # # # # # 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="[J:q=n`^mr5lp~0PKf/8"><field name="LEDS">`
+        . . . . . 
+        # . # . . 
+        . . . . . 
+        # . . . # 
+        . # # # .
+        `</field><next><block type="device_show_leds" id="GPs3aO]Pu=njetT4;*OE"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        # # # # # 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="zi8UZP%0yjBub4)g?dlH"><field name="LEDS">`
+        . # . # . 
+        . . . . . 
+        . . . . . 
+        # . . . # 
+        . # # # .
+        `</field><next><block type="device_show_leds" id="eNDX_Le}vi3}Shp?|c!k"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        # # # # # 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="[]!)q6=41t|00`wn6lJ?"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . # . # . 
+        # . . . # 
+        . # # # .
+        `</field></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
